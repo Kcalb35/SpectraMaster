@@ -1,0 +1,12 @@
+services:
+  spectra-master:
+    image: spectra-master:latest
+    build: .
+    container_name: spectra-master
+    ports:
+      - "0.0.0.0:${PORT:-3000}:3000"
+    volumes:
+      - ./data:/data
+    env_file:
+      - .env
+    restart: unless-stopped

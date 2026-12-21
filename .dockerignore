@@ -1,0 +1,11 @@
+# Runtime data & env
+data/
+spectra-backup-*.tar.gz
+.env
+
+# Build artifacts and local files
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.git/
+*.log
